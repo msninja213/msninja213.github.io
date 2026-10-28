@@ -6,7 +6,7 @@ title: research
 Various intellectual pursuits: 
 
 ## Publications
-Shah, Malaika, et al. [A Quantitative Analysis of Cultural Universals and Variation in Moral Association](https://escholarship.org/content/qt3km141jn/qt3km141jn.pdf). *Cognitive Science Society Conference 2026*.
+Shah, M., Xu, Y., & Ramezani, A. (2026). A Quantitative Analysis of Cultural Universals and Variation in Moral Association. Proceedings of the Annual Meeting of the Cognitive Science Society, 48. Retrieved from [https://escholarship.org/uc/item/3km141jn](https://escholarship.org/content/qt3km141jn/qt3km141jn.pdf)
 
 ## Conferences
 [Cogsci 2026](https://cognitivesciencesociety.org/cogsci-2026/). [Poster presentation](/attachments/CogSci2026Poster.pdf) (July 2026)

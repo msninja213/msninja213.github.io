@@ -30,6 +30,17 @@ document.addEventListener('DOMContentLoaded', function () {
       .openOn(map);
   }
 
+  // pins for countries with a written reflection get a different color (see .pin-reflection in style.css)
+  function pinIcon(el) {
+    var hasReflection = el && el.children.length > 0;
+    return L.divIcon({
+      html: '📍',
+      className: hasReflection ? 'pin pin-reflection' : 'pin',
+      iconSize: [24, 24],
+      iconAnchor: [12, 24]
+    });
+  }
+
   var baseStyle = { color: '#999', weight: 1, fillColor: '#e9e4d8', fillOpacity: 1 };
   var visitedStyle = { color: '#222', weight: 1, fillColor: '#c9a86a', fillOpacity: 1 };
 
@@ -52,7 +63,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
           L.marker(pos, {
             title: el.dataset.name,
-            icon: L.divIcon({ html: '📍', className: 'pin', iconSize: [24, 24], iconAnchor: [12, 24] })
+            icon: pinIcon(el)
           }).addTo(map).on('click', function () { showPost(f.id, pos); });
         }
       }).addTo(map);
@@ -60,6 +71,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
     L.marker([22.32, 114.17], {
       title: 'Hong Kong',
-      icon: L.divIcon({ html: '📍', className: 'pin', iconSize: [24, 24], iconAnchor: [12, 24] })
+      icon: pinIcon(posts['HKG'])
     }).addTo(map).on('click', function () { if (posts['HKG']) showPost('HKG', [22.32, 114.17]); });
 });

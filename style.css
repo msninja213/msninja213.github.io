@@ -66,6 +66,8 @@ nav a.active { font-weight: bold; }
 .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--popup-background); }
 .leaflet-popup-content h3 { margin: 0.5rem 0; }
 .pin { background: none; border: none; font-size: 22px; line-height: 1; }
+/* pins with a written reflection: shift the red emoji to gold */
+.pin-reflection { filter: hue-rotate(50deg) saturate(1.6) brightness(1.15); }
 
 /* phones: taller map so the pop-up has room */
 @media (max-width: 600px) {

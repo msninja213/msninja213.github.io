@@ -17,7 +17,7 @@ title: phd journey
           <li>L.L. Bean 100% cotton t-shirts. Classic and worth it</li>
           <li>Treating my PhD like an 8am-5pm job</li>
           <li>Mathematical Foundations Of Information Theory (A.I. Khinchin)</li>
-          <li><a href="https://md-product.com/en/products/md-notebook-a5?variant=48185191661792">Midori Graph Rule A5 Notebook</a>. Perfect size to carry everywhere</li>
+          <li>Midori Graph Rule B6 Slim Notebook</a>. Perfect size to carry everywhere</li>
         </ul>
       </div>
     </details>

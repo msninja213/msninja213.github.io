@@ -23,7 +23,7 @@ title: phd journey
     </details>
   </div>
 
-  <div class="tl-item right">
+  <!-- <div class="tl-item right">
     <details>
       <summary>Spring 2027</summary>
       <div class="reflection">
@@ -32,6 +32,6 @@ title: phd journey
         <p>Getting used to graduate school.</p>
       </div>
     </details>
-  </div>
+  </div> -->
 
 </div>
